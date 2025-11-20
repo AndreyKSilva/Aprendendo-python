@@ -1,0 +1,27 @@
+[
+    {
+        "nome": "Andrey",
+        "idade": "25",
+        "curso": "El\u00e9trica"
+    },
+    {
+        "nome": "Pedro C",
+        "idade": "25",
+        "curso": "Software"
+    },
+    {
+        "nome": "Lara",
+        "idade": "20",
+        "curso": "El\u00e9trica"
+    },
+    {
+        "nome": "Renan",
+        "idade": "30",
+        "curso": "Produ\u00e7\u00e3o"
+    },
+    {
+        "nome": "Diego",
+        "idade": "21",
+        "curso": "SI"
+    }
+]
